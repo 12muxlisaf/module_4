@@ -1,0 +1,6 @@
+1.CompletableFuture va Future farqi->Future natija oladi
+completableFuture futurga nisbatan kuchliroq varianti
+
+2.Thread pools ->  bu oldindan yaratilgan treadlar
+
+3.Thread-safe collection->xavfsiz thread safe collection u data va vaqt togri chiqishi uchun kerak
